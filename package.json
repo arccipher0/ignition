@@ -1,0 +1,19 @@
+{
+  "name": "ignition-instrument",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node verify.cjs",
+    "build": "bash build.sh",
+    "film": "node render.cjs film && bash mux.sh"
+  },
+  "description": "A playable twelve-cylinder engine and a procedural 4K film",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.62.1"
+  }
+}

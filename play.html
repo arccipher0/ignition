@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ignition · Play the V12</title>
+    <meta name="description" content="Turn a V12 into a musical instrument. Play the pistons, isolate a rhythm or watch the 32-second film.">
+    <meta property="og:title" content="Ignition · Play the V12">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Turn a V12 into a musical instrument. Play the pistons, isolate a rhythm or watch the 32-second film.">
+    <meta property="og:url" content="https://arccipher0.github.io/ignition/">
+    <meta property="og:image" content="https://arccipher0.github.io/ignition/docs/ignition.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141011'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ff6c38' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff6c38'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080b11;color:#eef1f5;font:15px/1.42 -apple-system,system-ui,sans-serif}main{width:min(96vw,154vh,1620px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:16px 0}header,nav,.row,.right{display:flex;align-items:center;justify-content:space-between;gap:16px}header{margin:0 0 13px}strong{font:italic 900 clamp(21px,2.18vw,35px)/1 'Helvetica Neue',Arial;letter-spacing:-.055em}strong i{color:#ff5938}small,output,.mini{font:500 11px/1.3 ui-monospace,Menlo,monospace;letter-spacing:.105em;text-transform:uppercase;color:#acb8c8}strong+small{margin-left:16px}button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;border-radius:5px;padding:10px 14px;transition:background .15s}button:hover{background:#262d39}button[aria-pressed=true]{color:white;background:#303847}button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid #ffac65}button:active{transform:translateY(1px)}nav{padding:3px;background:#161c26;gap:3px;font-weight:600;font-size:14px}canvas{width:100%;display:block;aspect-ratio:16/9;touch-action:none}figure{margin:0;position:relative;overflow:hidden;background:#0a0e1a}figure.live canvas{cursor:grab}figure.live canvas:active{cursor:grabbing}.row{margin-top:15px;min-height:47px}#go{font-weight:650;color:#111319;background:#f0ede7;min-width:148px;padding:13px 17px}#go:hover{background:#fff}#go b{color:#a13016}input{accent-color:#ff7049;cursor:pointer;flex:1;min-width:30px}#cursor{height:23px;appearance:none;background:linear-gradient(to right,#ff734b var(--v,0%),#494f57 var(--v,0%)) center/100% 3px no-repeat;margin:0}#cursor::-webkit-slider-thumb{appearance:none;background:#f5eeec;width:4px;height:17px}#pads{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin-top:12px}#pads button{border-bottom:3px solid #304459;background:#111725;border-radius:2px;color:#59677b;font:13px Menlo,monospace;padding:12px 0}#pads button[aria-pressed=true]{border-color:#f16739;color:#e7c399;background:#272020}#pads button.hit{background:#ffe6bf;color:#241a13}#pads button.hit[aria-pressed=false]{background:#384252;color:#aaa}#tip{margin:13px 0 0;color:#b5bfcd;font-size:14px}#panel{display:flex;align-items:center;gap:16px;flex:1}#panel input{max-width:260px}#view{margin-left:auto}output{white-space:nowrap}#sound{padding-inline:9px}#error{position:absolute;left:10%;top:40%;right:10%;text-align:center;color:#ffcd96}#position{min-width:92px}#power{color:#f2cba5} [hidden]{display:none!important}
+@media(max-width:790px){main{width:100%;padding:16px 0}header,.row,#pads,#tip{margin-left:14px;margin-right:14px}.row,nav,header,#panel{gap:8px}strong+small,#power{display:none}#go{min-width:98px}button,#go{padding:11px;font-size:13px}#pads{grid-template-columns:repeat(6,1fr)}#panel{flex-wrap:wrap}#view{margin-left:0}#sound{font-size:13px}#panel input{max-width:110px}#position{min-width:75px;font-size:10px;letter-spacing:0}}@media(max-width:410px){nav button{padding:9px 7px}strong{font-size:19px}#sound{padding:6px}.row{flex-wrap:wrap}#panel{order:3;flex-basis:100%}#go{min-width:89px}#pads{gap:4px}#position{min-width:auto}}
+@media(max-height:550px) and (orientation:landscape){main{width:min(98vw,125vh)}header{margin:0 0 4px}main{padding:4px 0}.row{margin-top:3px}}
+@media(min-width:791px){main:has(figure.live){width:min(96vw,126vh,1620px)}}
+#pads button{display:flex;align-items:center;justify-content:center;gap:9px;border-radius:4px;padding:12px 0}#pads button span{opacity:.81;font-size:11px}#pads button:focus-visible{outline:2px solid #fbd991}
+@media(max-width:790px){#pads button{gap:5px;padding:12px 2px;font-size:12px}#pads button span{font-size:10px}#tip{font-size:13px}}
+@media(min-width:791px){main:has(figure.live){width:min(94vw,118vh,1600px)}}
+#loading{position:absolute;inset:0;background:radial-gradient(ellipse,#283042,#0a0e1a);display:grid;align-content:center;text-align:center;padding:12px;color:white;font-size:14px;text-shadow:0 1px 4px black}
+#error{top:auto;bottom:4%;padding:12px;border-radius:6px;background:#080b11ed}
+@media(max-width:490px){#panel{order:3;flex-basis:100%}.row{flex-wrap:wrap}#panel input{width:65px}#panel{gap:5px}#view,#reset{padding-inline:6px}#pads button{flex-direction:column;gap:2px}}
+</style>
+<main><header><div><strong>IGNITION<i>.</i></strong><small>V12 &nbsp; / &nbsp; A mechanical score</small></div><nav aria-label="Mode"><button id="film" aria-pressed="true">Film</button><button id="jam" aria-pressed="false">Play the V12</button></nav></header>
+<figure><div id="loading" role="status">Assembling the V12…</div><canvas aria-label="Twin turbo V12. In instrument mode, drag to orbit."></canvas><div id="error" hidden></div></figure>
+<div class="row">
+<button id="go">Play film</button><input aria-label="Film position" type="range" id="cursor" min="0" max="32" value="0" step="0.016666667">
+<output id="position">0:00 / 0:32</output><output id="power">Cold start</output>
+<div id="panel" hidden><label for="rate" class="mini">Tempo</label><input type="range" id="rate" min="2" max="12" step=".25" value="4"><output id="tempo">120 BPM</output><button id="view" aria-pressed="true">X-ray</button><button id="reset">Reset</button></div>
+<button id="sound" aria-label="Mute sound">Mute</button></div><div id="pads" hidden></div>
+<p id="tip" hidden>Tap a pad to play a note. Press Start, then tap to mute or Shift-click to solo. Drag the engine to turn it.</p>
+<audio id="track" preload="auto" src="data:audio/mp4;base64,SND64"></audio>
+</main>
+<script>window.addEventListener('error',()=>{let e=document.getElementById('error');document.getElementById('loading').textContent='';e.hidden=false;e.textContent='The instrument needs WebGL 2. Try a current desktop browser with graphics acceleration enabled.'})</script>
+<script>BUNDLE</script>
+<!-- LICENSE3 -->
+</html>
